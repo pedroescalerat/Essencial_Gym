@@ -1,0 +1,13 @@
+<?php
+// Copia este archivo como C:\laragon\etc\apps\essencial\mail.php.
+// Mailpit local acepta SMTP sin autenticación en 127.0.0.1:1025.
+return [
+    "host" => "127.0.0.1",
+    "port" => 1025,
+    "username" => "",
+    "password" => "",
+    "encryption" => "",
+    "from_email" => "no-reply@essencial.local",
+    "from_name" => "Essencial Gym",
+    "base_url" => "http://localhost/essencial",
+];

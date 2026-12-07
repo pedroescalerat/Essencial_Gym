@@ -1,0 +1,13 @@
+{
+  "name": "essencial/gym-portal",
+  "description": "Portal local de administración y membresías de Essencial Gym",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^7.0"
+  },
+  "config": {
+    "allow-plugins": {},
+    "sort-packages": true
+  }
+}

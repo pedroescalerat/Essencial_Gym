@@ -1,0 +1,25 @@
+# Credenciales y configuraciones locales
+config.local.php
+.env
+.env.*
+!.env.example
+*.cnf
+/database.php
+/mail.php
+/admin-first-login.txt
+/mysql-backup.cnf
+/mysql-restore.cnf
+
+# Respaldos y temporales
+/backups/
+*.sql.gz
+*.sql.bak
+/gimnasio_db_*.sql
+/backup*.sql
+*.zip
+*.log
+*.tmp
+/node_modules/
+/vendor/
+/.idea/
+/.vscode/

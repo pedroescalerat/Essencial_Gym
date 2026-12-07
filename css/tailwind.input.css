@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@source "../index.html";
+@source "../*.php";
+@source "../admin";
+
+@theme {
+  --color-gym-navy: #08172f;
+  --color-gym-card: #102443;
+  --color-gym-gold: #e7bd5b;
+}

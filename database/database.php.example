@@ -1,0 +1,8 @@
+<?php
+return [
+    'host' => '127.0.0.1',
+    'user' => 'essencial_app',
+    'password' => 'REPLACE_WITH_RANDOM_APP_PASSWORD',
+    'database' => 'gimnasio_db',
+    'port' => 3306,
+];

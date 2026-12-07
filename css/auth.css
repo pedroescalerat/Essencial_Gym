@@ -1,0 +1,68 @@
+﻿.auth-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: clamp(2rem, 6vw, 4rem) 1.25rem;
+    background: radial-gradient(ellipse at 50% 0%, rgba(231,189,91,.07), transparent 36rem);
+}
+.auth-card {
+    width: 100%;
+    max-width: 500px;
+    padding: clamp(1.4rem, 4vw, 2.5rem);
+    background: linear-gradient(145deg, rgba(20,43,76,.97), rgba(16,36,67,.97));
+    border: 1px solid rgba(174,187,208,.16);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+.auth-card h1, .auth-card h2 { margin-bottom: .55rem; font-size: clamp(1.65rem, 4vw, 2rem); }
+.auth-card .subtitle {
+    color: var(--text-muted);
+    margin-bottom: 1.6rem;
+    font-size: .96rem;
+}
+.form-group { margin-bottom: 1rem; }
+.form-group label {
+    display: block;
+    margin-bottom: .45rem;
+    font-size: .9rem;
+    font-weight: 600;
+    color: #d9e0eb;
+}
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 48px;
+    padding: .75rem .9rem;
+    background-color: rgba(8,23,47,.82);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-main);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.form-group input::placeholder { color: #7587a2; }
+.form-group input:hover, .form-group select:hover { border-color: #496181; }
+.form-group input:focus, .form-group select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(231,189,91,.13);
+}
+.auth-card .btn { width: 100%; margin-top: .5rem; }
+.auth-footer {
+    margin-top: 1.35rem;
+    text-align: center;
+    font-size: .92rem;
+    color: var(--text-muted);
+}
+.auth-footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+.auth-footer a:hover { text-decoration: underline; }
+.form-message {
+    margin: 0 0 1rem;
+    padding: .85rem 1rem;
+    background: rgba(231,189,91,.08);
+    border: 1px solid rgba(231,189,91,.5);
+    border-radius: 8px;
+    color: var(--text-main);
+    line-height: 1.5;
+}
